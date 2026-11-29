@@ -1,59 +1,351 @@
-last_attempt: '2026-11-28T22:01:39Z'
+last_attempt: '2026-11-29T22:01:29Z'
 conferences:
   NeurIPS:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-11-28T22:01:39Z'
     needs_review: true
     issues:
+    - 'https://neurips.cc/: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443): Max retries exceeded with
+      url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'', port=443) at 0x71759ce3ea50>, ''Connection
+      to neurips.cc timed out. (connect timeout=10)''))'
+    - 'https://neurips.cc/Conferences/FutureMeetings: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443):
+      Max retries exceeded with url: /Conferences/FutureMeetings (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3cec0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2024: abstract: not extracted this attempt; retained previous value'
+    - '2024: conference: not extracted this attempt; retained previous value'
+    - '2024: https://neurips.cc/Conferences/2024/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3d3a0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2024: https://neurips.cc/Conferences/2024/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3d3a0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2024: https://neurips.cc/Conferences/2024/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3d3a0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2024: https://neurips.cc/Conferences/2024/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3d3a0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2024: https://neurips.cc/Conferences/2024: venue: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3ca70>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2024: notification: not extracted this attempt; retained previous value'
+    - '2024: paper: not extracted this attempt; retained previous value'
+    - '2025: abstract: not extracted this attempt; retained previous value'
+    - '2025: conference: not extracted this attempt; retained previous value'
+    - '2025: https://neurips.cc/Conferences/2025/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3dca0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2025: https://neurips.cc/Conferences/2025/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3dca0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2025: https://neurips.cc/Conferences/2025/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3dca0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2025: https://neurips.cc/Conferences/2025/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3dca0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2025: https://neurips.cc/Conferences/2025: venue: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3e0f0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2025: notification: not extracted this attempt; retained previous value'
+    - '2025: paper: not extracted this attempt; retained previous value'
+    - '2026: abstract: not extracted this attempt; retained previous value'
+    - '2026: conference: not extracted this attempt; retained previous value'
+    - '2026: https://neurips.cc/Conferences/2026/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3e240>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2026: https://neurips.cc/Conferences/2026/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3e240>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2026: https://neurips.cc/Conferences/2026/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3e240>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2026: https://neurips.cc/Conferences/2026/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3e240>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
+    - '2026: notification: not extracted this attempt; retained previous value'
+    - '2026: paper: not extracted this attempt; retained previous value'
     - '2027: abstract: not announced or historical source unavailable'
     - '2027: conference: not announced or historical source unavailable'
+    - '2027: https://neurips.cc/Conferences/FutureMeetings: source: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/FutureMeetings (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3dfa0>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
     - '2027: notification: not announced or historical source unavailable'
     - '2027: paper: not announced or historical source unavailable'
     - '2028: abstract: not announced or historical source unavailable'
     - '2028: conference: not announced or historical source unavailable'
+    - '2028: https://neurips.cc/Conferences/FutureMeetings: source: ConnectTimeout: HTTPSConnectionPool(host=''neurips.cc'',
+      port=443): Max retries exceeded with url: /Conferences/FutureMeetings (Caused by ConnectTimeoutError(<HTTPSConnection(host=''neurips.cc'',
+      port=443) at 0x71759ce3dc70>, ''Connection to neurips.cc timed out. (connect timeout=10)''))'
     - '2028: notification: not announced or historical source unavailable'
     - '2028: paper: not announced or historical source unavailable'
     sources:
     - https://neurips.cc/
   ICLR:
-    last_attempt: '2026-11-28T22:01:39Z'
-    last_success: '2026-11-28T22:01:39Z'
-    needs_review: false
-    issues: []
-    sources:
-    - https://iclr.cc/
-  ICML:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-11-28T22:01:39Z'
     needs_review: true
     issues:
+    - 'https://iclr.cc/: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443): Max retries exceeded with url: /
+      (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'', port=443) at 0x71759ce446e0>, ''Connection to iclr.cc
+      timed out. (connect timeout=10)''))'
+    - '2024: abstract: not extracted this attempt; retained previous value'
+    - '2024: conference: not extracted this attempt; retained previous value'
+    - '2024: https://iclr.cc/Conferences/2024/CallForPapers: notification: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'',
+      port=443): Max retries exceeded with url: /Conferences/2024/CallForPapers (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce45e80>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2024: https://iclr.cc/Conferences/2024/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce44770>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2024: https://iclr.cc/Conferences/2024/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce44770>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2024: https://iclr.cc/Conferences/2024/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce44770>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2024: https://iclr.cc/Conferences/2024/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce44770>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2024: https://iclr.cc/Conferences/2024: venue: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2024 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'', port=443)
+      at 0x71759ce448f0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2024: notification: not extracted this attempt; retained previous value'
+    - '2024: paper: not extracted this attempt; retained previous value'
+    - '2025: abstract: not extracted this attempt; retained previous value'
+    - '2025: conference: not extracted this attempt; retained previous value'
+    - '2025: https://iclr.cc/Conferences/2025/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce45af0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2025: https://iclr.cc/Conferences/2025/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce45af0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2025: https://iclr.cc/Conferences/2025/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce45af0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2025: https://iclr.cc/Conferences/2025/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce45af0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2025: https://iclr.cc/Conferences/2025: venue: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2025 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'', port=443)
+      at 0x71759ce45fd0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2025: notification: not extracted this attempt; retained previous value'
+    - '2025: paper: not extracted this attempt; retained previous value'
+    - '2026: abstract: not extracted this attempt; retained previous value'
+    - '2026: conference: not extracted this attempt; retained previous value'
+    - '2026: https://iclr.cc/Conferences/2026/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce448c0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2026: https://iclr.cc/Conferences/2026/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce448c0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2026: https://iclr.cc/Conferences/2026/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce448c0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2026: https://iclr.cc/Conferences/2026/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce448c0>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2026: https://iclr.cc/Conferences/2026: venue: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'', port=443)
+      at 0x71759ce47050>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2026: notification: not extracted this attempt; retained previous value'
+    - '2026: paper: not extracted this attempt; retained previous value'
+    - '2027: abstract: not extracted this attempt; retained previous value'
+    - '2027: conference: not extracted this attempt; retained previous value'
+    - '2027: https://iclr.cc/Conferences/2027/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce47950>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2027: https://iclr.cc/Conferences/2027/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce47950>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2027: https://iclr.cc/Conferences/2027/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce47950>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2027: https://iclr.cc/Conferences/2027/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'',
+      port=443) at 0x71759ce47950>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2027: https://iclr.cc/Conferences/2027: venue: ConnectTimeout: HTTPSConnectionPool(host=''iclr.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iclr.cc'', port=443)
+      at 0x71759ce47f80>, ''Connection to iclr.cc timed out. (connect timeout=10)''))'
+    - '2027: notification: not extracted this attempt; retained previous value'
+    - '2027: paper: not extracted this attempt; retained previous value'
+    sources:
+    - https://iclr.cc/
+  ICML:
+    last_attempt: '2026-11-29T22:01:29Z'
+    last_success: '2026-11-28T22:01:39Z'
+    needs_review: true
+    issues:
+    - 'https://icml.cc/: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443): Max retries exceeded with url: /
+      (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'', port=443) at 0x71759ce3a540>, ''Connection to icml.cc
+      timed out. (connect timeout=10)''))'
+    - 'https://icml.cc/Conferences/FutureMeetings: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443): Max retries
+      exceeded with url: /Conferences/FutureMeetings (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'', port=443)
+      at 0x71759ce39430>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
     - '2024: abstract: not announced or historical source unavailable'
+    - '2024: conference: not extracted this attempt; retained previous value'
+    - '2024: https://icml.cc/Conferences/2024/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce38890>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2024: https://icml.cc/Conferences/2024/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce38890>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2024: https://icml.cc/Conferences/2024/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce38890>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2024: https://icml.cc/Conferences/2024/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce38890>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2024: https://icml.cc/Conferences/2024: venue: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2024 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'', port=443)
+      at 0x71759ce3a210>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2024: notification: not extracted this attempt; retained previous value'
+    - '2024: paper: not extracted this attempt; retained previous value'
+    - '2025: abstract: not extracted this attempt; retained previous value'
+    - '2025: conference: not extracted this attempt; retained previous value'
+    - '2025: https://icml.cc/Conferences/2025/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ac60>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2025: https://icml.cc/Conferences/2025/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ac60>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2025: https://icml.cc/Conferences/2025/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ac60>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2025: https://icml.cc/Conferences/2025/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ac60>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2025: https://icml.cc/Conferences/2025: venue: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2025 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'', port=443)
+      at 0x71759ce3bbc0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2025: notification: not extracted this attempt; retained previous value'
+    - '2025: paper: not extracted this attempt; retained previous value'
+    - '2026: abstract: not extracted this attempt; retained previous value'
+    - '2026: conference: not extracted this attempt; retained previous value'
+    - '2026: https://icml.cc/Conferences/2026/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3bfb0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2026: https://icml.cc/Conferences/2026/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3bfb0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2026: https://icml.cc/Conferences/2026/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3bfb0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2026: https://icml.cc/Conferences/2026/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3bfb0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2026: https://icml.cc/Conferences/2026: venue: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443): Max
+      retries exceeded with url: /Conferences/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'', port=443)
+      at 0x71759ce3b1a0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2026: notification: not extracted this attempt; retained previous value'
+    - '2026: paper: not extracted this attempt; retained previous value'
+    - '2027: abstract: not extracted this attempt; retained previous value'
+    - '2027: conference: not extracted this attempt; retained previous value'
+    - '2027: https://icml.cc/Conferences/2027/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ca70>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2027: https://icml.cc/Conferences/2027/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ca70>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2027: https://icml.cc/Conferences/2027/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ca70>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2027: https://icml.cc/Conferences/2027/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3ca70>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
+    - '2027: https://icml.cc/Conferences/FutureMeetings: source: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/FutureMeetings (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3f110>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
     - '2027: notification: not announced or historical source unavailable'
+    - '2027: paper: not extracted this attempt; retained previous value'
     - '2028: abstract: not announced or historical source unavailable'
     - '2028: conference: not announced or historical source unavailable'
+    - '2028: https://icml.cc/Conferences/FutureMeetings: source: ConnectTimeout: HTTPSConnectionPool(host=''icml.cc'', port=443):
+      Max retries exceeded with url: /Conferences/FutureMeetings (Caused by ConnectTimeoutError(<HTTPSConnection(host=''icml.cc'',
+      port=443) at 0x71759ce3c7a0>, ''Connection to icml.cc timed out. (connect timeout=10)''))'
     - '2028: notification: not announced or historical source unavailable'
     - '2028: paper: not announced or historical source unavailable'
     sources:
     - https://icml.cc/
   ECCV:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-11-28T22:01:39Z'
-    needs_review: false
-    issues: []
+    needs_review: true
+    issues:
+    - 'https://eccv.ecva.net/: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'', port=443): Max retries exceeded
+      with url: / (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'', port=443): Failed to resolve ''eccv.ecva.net''
+      ([Errno -3] Temporary failure in name resolution)"))'
+    - '2024: abstract: not extracted this attempt; retained previous value'
+    - '2024: conference: not extracted this attempt; retained previous value'
+    - '2024: https://eccv.ecva.net/Conferences/2024/Dates: abstract: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2024: https://eccv.ecva.net/Conferences/2024/Dates: conference: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2024: https://eccv.ecva.net/Conferences/2024/Dates: notification: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2024: https://eccv.ecva.net/Conferences/2024/Dates: paper: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2024: notification: not extracted this attempt; retained previous value'
+    - '2024: paper: not extracted this attempt; retained previous value'
+    - '2026: abstract: not extracted this attempt; retained previous value'
+    - '2026: conference: not extracted this attempt; retained previous value'
+    - '2026: https://eccv.ecva.net/Conferences/2026/Dates: abstract: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2026: https://eccv.ecva.net/Conferences/2026/Dates: conference: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2026: https://eccv.ecva.net/Conferences/2026/Dates: notification: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2026: https://eccv.ecva.net/Conferences/2026/Dates: paper: ConnectionError: HTTPSConnectionPool(host=''eccv.ecva.net'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by NameResolutionError("HTTPSConnection(host=''eccv.ecva.net'',
+      port=443): Failed to resolve ''eccv.ecva.net'' ([Errno -3] Temporary failure in name resolution)"))'
+    - '2026: notification: not extracted this attempt; retained previous value'
+    - '2026: paper: not extracted this attempt; retained previous value'
     sources:
     - https://eccv.ecva.net/
   ICCV:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-09-06T16:00:05Z'
     needs_review: true
     issues:
+    - 'https://iccv.thecvf.com/: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'', port=443): Max retries exceeded
+      with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'', port=443) at 0x71759cc24f20>,
+      ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: abstract: not extracted this attempt; retained previous value'
+    - '2025: conference: not extracted this attempt; retained previous value'
+    - '2025: https://iccv.thecvf.com/Conferences/2025/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759cdc5430>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: https://iccv.thecvf.com/Conferences/2025/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759cdc5430>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: https://iccv.thecvf.com/Conferences/2025/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759cdc5430>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: https://iccv.thecvf.com/Conferences/2025/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759cdc5430>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: notification: not extracted this attempt; retained previous value'
+    - '2025: paper: not extracted this attempt; retained previous value'
     - '2027: abstract: not announced or historical source unavailable'
     - '2027: conference: not announced or historical source unavailable'
-    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: abstract: Main paper schedule table missing or changed'
-    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: conference: Main conference meeting range missing'
-    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: notification: Main paper schedule table missing or changed'
-    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: paper: Main paper schedule table missing or changed'
-    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: schedule not announced or parser not configured'
+    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759caf9040>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759caf9040>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759caf9040>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''iccv.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''iccv.thecvf.com'',
+      port=443) at 0x71759caf9040>, ''Connection to iccv.thecvf.com timed out. (connect timeout=10)''))'
     - '2027: notification: not announced or historical source unavailable'
     - '2027: paper: not announced or historical source unavailable'
     - '2029: abstract: not announced or historical source unavailable'
@@ -69,8 +361,8 @@ conferences:
     sources:
     - https://iccv.thecvf.com/
   ISSCC:
-    last_attempt: '2026-11-28T22:01:39Z'
-    last_success: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
+    last_success: '2026-11-29T22:01:29Z'
     needs_review: true
     issues:
     - '2024: abstract: not announced or historical source unavailable'
@@ -79,7 +371,7 @@ conferences:
     - https://www.isscc.org/
     - https://www.isscc.org/past-conferences
   VLSI:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-09-06T16:22:52Z'
     needs_review: true
     issues:
@@ -110,7 +402,7 @@ conferences:
     sources:
     - https://www.vlsisymposium.org/
   CICC:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-09-06T16:25:00Z'
     needs_review: true
     issues:
@@ -130,7 +422,7 @@ conferences:
     sources:
     - https://www.ieee-cicc.org/
   ESSERC:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-10-07T20:25:25Z'
     needs_review: true
     issues:
@@ -157,17 +449,84 @@ conferences:
     - https://www.esserc.org/
     - https://www.esserc2026.org/
   EMNLP:
-    last_attempt: '2026-11-28T22:01:39Z'
-    last_success: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
+    last_success: '2026-11-29T22:01:29Z'
     needs_review: false
     issues: []
     sources:
     - https://2026.emnlp.org/
   CVPR:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: '2026-11-28T22:01:39Z'
     needs_review: true
     issues:
+    - 'https://cvpr.thecvf.com/: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'', port=443): Max retries exceeded
+      with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'', port=443) at 0x71759ca580b0>,
+      ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2024: abstract: not extracted this attempt; retained previous value'
+    - '2024: conference: not extracted this attempt; retained previous value'
+    - '2024: https://cvpr.thecvf.com/Conferences/2024/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c614aa0>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2024: https://cvpr.thecvf.com/Conferences/2024/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c614aa0>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2024: https://cvpr.thecvf.com/Conferences/2024/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c614aa0>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2024: https://cvpr.thecvf.com/Conferences/2024/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2024/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c614aa0>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2024: notification: not extracted this attempt; retained previous value'
+    - '2024: paper: not extracted this attempt; retained previous value'
+    - '2025: abstract: not extracted this attempt; retained previous value'
+    - '2025: conference: not extracted this attempt; retained previous value'
+    - '2025: https://cvpr.thecvf.com/Conferences/2025/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759b882420>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: https://cvpr.thecvf.com/Conferences/2025/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759b882420>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: https://cvpr.thecvf.com/Conferences/2025/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759b882420>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: https://cvpr.thecvf.com/Conferences/2025/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2025/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759b882420>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2025: notification: not extracted this attempt; retained previous value'
+    - '2025: paper: not extracted this attempt; retained previous value'
+    - '2026: abstract: not extracted this attempt; retained previous value'
+    - '2026: conference: not extracted this attempt; retained previous value'
+    - '2026: https://cvpr.thecvf.com/Conferences/2026/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c56db20>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2026: https://cvpr.thecvf.com/Conferences/2026/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c56db20>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2026: https://cvpr.thecvf.com/Conferences/2026/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c56db20>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2026: https://cvpr.thecvf.com/Conferences/2026/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2026/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759c56db20>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2026: notification: not extracted this attempt; retained previous value'
+    - '2026: paper: not extracted this attempt; retained previous value'
+    - '2027: abstract: not extracted this attempt; retained previous value'
+    - '2027: conference: not extracted this attempt; retained previous value'
+    - '2027: https://cvpr.thecvf.com/Conferences/2027/Dates: abstract: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759ce44a10>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: https://cvpr.thecvf.com/Conferences/2027/Dates: conference: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759ce44a10>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: https://cvpr.thecvf.com/Conferences/2027/Dates: notification: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759ce44a10>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: https://cvpr.thecvf.com/Conferences/2027/Dates: paper: ConnectTimeout: HTTPSConnectionPool(host=''cvpr.thecvf.com'',
+      port=443): Max retries exceeded with url: /Conferences/2027/Dates (Caused by ConnectTimeoutError(<HTTPSConnection(host=''cvpr.thecvf.com'',
+      port=443) at 0x71759ce44a10>, ''Connection to cvpr.thecvf.com timed out. (connect timeout=10)''))'
+    - '2027: notification: not extracted this attempt; retained previous value'
+    - '2027: paper: not extracted this attempt; retained previous value'
     - '2028: abstract: not announced or historical source unavailable'
     - '2028: conference: not announced or historical source unavailable'
     - '2028: notification: not announced or historical source unavailable'
@@ -187,7 +546,7 @@ conferences:
     sources:
     - https://cvpr.thecvf.com/
   A-SSCC:
-    last_attempt: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
     last_success: null
     needs_review: true
     issues:
@@ -200,22 +559,11 @@ conferences:
     - '2024: venue: parsing incomplete; retained previous value'
     - '2025: abstract: not announced or historical source unavailable'
     - '2026: abstract: not announced or historical source unavailable'
-    - '2026: conference: not extracted this attempt; retained previous value'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: conference: ParseError: Official PDF
-      URL returned non-PDF content'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: notification: ParseError: Official
-      PDF URL returned non-PDF content'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: paper: ParseError: Official PDF URL
-      returned non-PDF content'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: venue: ParseError: Official PDF URL
-      returned non-PDF content'
-    - '2026: notification: not extracted this attempt; retained previous value'
-    - '2026: paper: not extracted this attempt; retained previous value'
     sources:
     - https://www.a-sscc2026.org/
   ISICAS:
-    last_attempt: '2026-11-28T22:01:39Z'
-    last_success: '2026-11-28T22:01:39Z'
+    last_attempt: '2026-11-29T22:01:29Z'
+    last_success: '2026-11-29T22:01:29Z'
     needs_review: true
     issues:
     - '2024: abstract: not announced or historical source unavailable'
@@ -228,5 +576,5 @@ conferences:
     sources:
     - https://2026.ieee-isicas.org/
     - https://ieee-cas.org/conference-events
-last_success: '2026-11-28T22:01:39Z'
+last_success: '2026-11-29T22:01:29Z'
 record_count: 56
