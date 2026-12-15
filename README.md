@@ -68,7 +68,7 @@ bundle install
 .venv/bin/python -m utils.collector.sync
 .venv/bin/python -m utils.collector.sync --validate-only
 .venv/bin/python -m unittest discover -s tests -v
-node tests/test_schedule.js
+node --test tests/test_*.js
 bundle exec jekyll build --future
 .venv/bin/python -m utils.validate_site
 bundle exec htmlproofer ./_site --disable-external --check-favicon --check-html --url-swap '^/mms-deadlines/:/'
