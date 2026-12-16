@@ -1,8 +1,8 @@
-last_attempt: '2026-12-16T07:18:10Z'
+last_attempt: '2026-12-16T22:30:04Z'
 conferences:
   NeurIPS:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: true
     issues:
     - '2027: abstract: not announced or historical source unavailable'
@@ -16,15 +16,15 @@ conferences:
     sources:
     - https://neurips.cc/
   ICLR:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: false
     issues: []
     sources:
     - https://iclr.cc/
   ICML:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: true
     issues:
     - '2024: abstract: not announced or historical source unavailable'
@@ -36,32 +36,17 @@ conferences:
     sources:
     - https://icml.cc/
   ECCV:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-15T15:19:35Z'
-    needs_review: true
-    issues:
-    - 'https://www.thecvf.com/?page_id=100: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443): Max retries
-      exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'', port=443)
-      at 0x7074b2a4e990>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2024: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b1ce7620>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2026: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2a87c80>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
+    needs_review: false
+    issues: []
     sources:
     - https://eccv.ecva.net/
   ICCV:
-    last_attempt: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
     last_success: '2026-09-06T16:00:05Z'
     needs_review: true
     issues:
-    - 'https://www.thecvf.com/?page_id=100: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443): Max retries
-      exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'', port=443)
-      at 0x7074b2ac6390>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2025: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2a9f080>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2027: abstract: not announced or historical source unavailable'
     - '2027: conference: not announced or historical source unavailable'
     - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: abstract: Main paper schedule table missing or changed'
@@ -69,31 +54,23 @@ conferences:
     - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: notification: Main paper schedule table missing or changed'
     - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: paper: Main paper schedule table missing or changed'
     - '2027: https://iccv.thecvf.com/Conferences/2027/Dates: schedule not announced or parser not configured'
-    - '2027: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2a9ea80>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2027: notification: not announced or historical source unavailable'
     - '2027: paper: not announced or historical source unavailable'
     - '2029: abstract: not announced or historical source unavailable'
     - '2029: conference: not announced or historical source unavailable'
-    - '2029: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2a9e300>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
+    - '2029: https://www.thecvf.com/?page_id=100: schedule not announced or parser not configured'
     - '2029: notification: not announced or historical source unavailable'
     - '2029: paper: not announced or historical source unavailable'
     - '2029: venue: not announced or historical source unavailable'
     - '2031: abstract: not announced or historical source unavailable'
     - '2031: conference: not announced or historical source unavailable'
-    - '2031: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2a9df70>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2031: notification: not announced or historical source unavailable'
     - '2031: paper: not announced or historical source unavailable'
     sources:
     - https://iccv.thecvf.com/
   ISSCC:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: true
     issues:
     - '2024: abstract: not announced or historical source unavailable'
@@ -102,69 +79,38 @@ conferences:
     - https://www.isscc.org/
     - https://www.isscc.org/past-conferences
   VLSI:
-    last_attempt: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
     last_success: '2026-09-06T16:22:52Z'
     needs_review: true
     issues:
-    - 'https://www.vlsisymposium.org/: ConnectTimeout: HTTPSConnectionPool(host=''www.vlsisymposium.org'', port=443): Max
-      retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.vlsisymposium.org'', port=443)
-      at 0x7074b288a750>, ''Connection to www.vlsisymposium.org timed out. (connect timeout=10)''))'
-    - 'https://www.vlsisymposium.org/future-symposia/: ConnectTimeout: HTTPSConnectionPool(host=''www.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /future-symposia/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.vlsisymposium.org'',
-      port=443) at 0x7074b2888fb0>, ''Connection to www.vlsisymposium.org timed out. (connect timeout=10)''))'
+    - 'https://www.vlsisymposium.org/future-symposia/: HTTPError: 404 Client Error: Not Found for url: https://www.vlsisymposium.org/future-symposia/'
     - '2024: abstract: not announced or historical source unavailable'
-    - '2024: conference: not extracted this attempt; retained previous value'
-    - '2024: https://archive.vlsisymposium.org/24web/: conference: ConnectTimeout: HTTPSConnectionPool(host=''archive.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /24web/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=''archive.vlsisymposium.org'',
-      port=443) at 0x7074b28885f0>, ''Connection to archive.vlsisymposium.org timed out. (connect timeout=10)''))'
-    - '2024: https://archive.vlsisymposium.org/24web/call-for-papers/: paper: ConnectTimeout: HTTPSConnectionPool(host=''archive.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /24web/call-for-papers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=''archive.vlsisymposium.org'',
-      port=443) at 0x7074b2889850>, ''Connection to archive.vlsisymposium.org timed out. (connect timeout=10)''))'
     - '2024: notification: not announced or historical source unavailable'
-    - '2024: paper: not extracted this attempt; retained previous value'
     - '2025: abstract: not announced or historical source unavailable'
-    - '2025: conference: not extracted this attempt; retained previous value'
-    - '2025: https://archive.vlsisymposium.org/25web/index.html: conference: ConnectTimeout: HTTPSConnectionPool(host=''archive.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /25web/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host=''archive.vlsisymposium.org'',
-      port=443) at 0x7074b2889b20>, ''Connection to archive.vlsisymposium.org timed out. (connect timeout=10)''))'
-    - '2025: https://archive.vlsisymposium.org/25web/index.html: paper: ConnectTimeout: HTTPSConnectionPool(host=''archive.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /25web/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host=''archive.vlsisymposium.org'',
-      port=443) at 0x7074b2889b20>, ''Connection to archive.vlsisymposium.org timed out. (connect timeout=10)''))'
     - '2025: notification: not announced or historical source unavailable'
-    - '2025: paper: not extracted this attempt; retained previous value'
     - '2026: abstract: not announced or historical source unavailable'
     - '2026: conference: not extracted this attempt; retained previous value'
     - '2026: https://www.vlsisymposium.org/wp-content/uploads/2025/10/2026-Symposium-on-VLSI-Technology-Circuits-Call-for-Papers-PR.pdf:
-      conference: ConnectTimeout: HTTPSConnectionPool(host=''www.vlsisymposium.org'', port=443): Max retries exceeded with
-      url: /wp-content/uploads/2025/10/2026-Symposium-on-VLSI-Technology-Circuits-Call-for-Papers-PR.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.vlsisymposium.org'',
-      port=443) at 0x7074b288aed0>, ''Connection to www.vlsisymposium.org timed out. (connect timeout=10)''))'
+      conference: HTTPError: 404 Client Error: Not Found for url: https://www.vlsisymposium.org/wp-content/uploads/2025/10/2026-Symposium-on-VLSI-Technology-Circuits-Call-for-Papers-PR.pdf'
     - '2026: https://www.vlsisymposium.org/wp-content/uploads/2025/10/2026-Symposium-on-VLSI-Technology-Circuits-Call-for-Papers-PR.pdf:
-      paper: ConnectTimeout: HTTPSConnectionPool(host=''www.vlsisymposium.org'', port=443): Max retries exceeded with url:
-      /wp-content/uploads/2025/10/2026-Symposium-on-VLSI-Technology-Circuits-Call-for-Papers-PR.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.vlsisymposium.org'',
-      port=443) at 0x7074b288aed0>, ''Connection to www.vlsisymposium.org timed out. (connect timeout=10)''))'
+      paper: HTTPError: 404 Client Error: Not Found for url: https://www.vlsisymposium.org/wp-content/uploads/2025/10/2026-Symposium-on-VLSI-Technology-Circuits-Call-for-Papers-PR.pdf'
     - '2026: notification: not announced or historical source unavailable'
     - '2026: paper: not extracted this attempt; retained previous value'
     - '2027: abstract: not announced or historical source unavailable'
     - '2027: conference: not extracted this attempt; retained previous value'
-    - '2027: https://dev.vlsisymposium.org/: paper: ConnectTimeout: HTTPSConnectionPool(host=''dev.vlsisymposium.org'', port=443):
-      Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=''dev.vlsisymposium.org'', port=443)
-      at 0x7074b28884d0>, ''Connection to dev.vlsisymposium.org timed out. (connect timeout=10)''))'
-    - '2027: https://www.vlsisymposium.org/future-symposia/: source: ConnectTimeout: HTTPSConnectionPool(host=''www.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /future-symposia/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.vlsisymposium.org'',
-      port=443) at 0x7074b288af60>, ''Connection to www.vlsisymposium.org timed out. (connect timeout=10)''))'
+    - '2027: https://dev.vlsisymposium.org/: paper: HTTPError: 401 Client Error: Unauthorized for url: https://dev.vlsisymposium.org/'
+    - '2027: https://www.vlsisymposium.org/future-symposia/: source: HTTPError: 404 Client Error: Not Found for url: https://www.vlsisymposium.org/future-symposia/'
     - '2027: notification: not announced or historical source unavailable'
     - '2027: paper: not extracted this attempt; retained previous value'
     - '2028: abstract: not announced or historical source unavailable'
     - '2028: conference: not extracted this attempt; retained previous value'
-    - '2028: https://www.vlsisymposium.org/future-symposia/: source: ConnectTimeout: HTTPSConnectionPool(host=''www.vlsisymposium.org'',
-      port=443): Max retries exceeded with url: /future-symposia/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.vlsisymposium.org'',
-      port=443) at 0x7074b2889190>, ''Connection to www.vlsisymposium.org timed out. (connect timeout=10)''))'
+    - '2028: https://www.vlsisymposium.org/future-symposia/: source: HTTPError: 404 Client Error: Not Found for url: https://www.vlsisymposium.org/future-symposia/'
     - '2028: notification: not announced or historical source unavailable'
     - '2028: paper: not announced or historical source unavailable'
     sources:
     - https://www.vlsisymposium.org/
   CICC:
-    last_attempt: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
     last_success: '2026-09-06T16:25:00Z'
     needs_review: true
     issues:
@@ -184,14 +130,14 @@ conferences:
     sources:
     - https://www.ieee-cicc.org/
   ESSERC:
-    last_attempt: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
     last_success: '2026-10-07T20:25:25Z'
     needs_review: true
     issues:
     - 'https://www.esserc.org/: ParserError: String does not contain a date: ...'
     - '2024: abstract: not announced or historical source unavailable'
     - '2025: abstract: not announced or historical source unavailable'
-    - '2025: https://www.esserc2025.org/papers: paper: HTTPError: 522 Server Error: <none> for url: https://soundauthority.co/sound-authority/'
+    - '2025: https://www.esserc2025.org/papers: paper: ParseError: Edition identity not found: ESSERC 2025'
     - '2025: paper: parsing incomplete; retained previous value'
     - '2026: abstract: not announced or historical source unavailable'
     - '2026: conference: not extracted this attempt; retained previous value'
@@ -211,68 +157,40 @@ conferences:
     - https://www.esserc.org/
     - https://www.esserc2026.org/
   EMNLP:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: false
     issues: []
     sources:
     - https://2026.emnlp.org/
   CVPR:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-15T15:19:35Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: true
     issues:
-    - 'https://www.thecvf.com/?page_id=100: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443): Max retries
-      exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'', port=443)
-      at 0x7074b2de0fb0>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2024: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b1b85160>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2025: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b26c5af0>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2026: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b1c330e0>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
-    - '2027: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b225a2a0>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2028: abstract: not announced or historical source unavailable'
     - '2028: conference: not announced or historical source unavailable'
-    - '2028: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2259fd0>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2028: notification: not announced or historical source unavailable'
     - '2028: paper: not announced or historical source unavailable'
     - '2029: abstract: not announced or historical source unavailable'
     - '2029: conference: not announced or historical source unavailable'
-    - '2029: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b225a210>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2029: notification: not announced or historical source unavailable'
     - '2029: paper: not announced or historical source unavailable'
     - '2030: abstract: not announced or historical source unavailable'
     - '2030: conference: not announced or historical source unavailable'
-    - '2030: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2259760>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2030: notification: not announced or historical source unavailable'
     - '2030: paper: not announced or historical source unavailable'
     - '2031: abstract: not announced or historical source unavailable'
     - '2031: conference: not announced or historical source unavailable'
-    - '2031: https://www.thecvf.com/?page_id=100: source: ConnectTimeout: HTTPSConnectionPool(host=''www.thecvf.com'', port=443):
-      Max retries exceeded with url: /?page_id=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host=''www.thecvf.com'',
-      port=443) at 0x7074b2258bf0>, ''Connection to www.thecvf.com timed out. (connect timeout=10)''))'
     - '2031: notification: not announced or historical source unavailable'
     - '2031: paper: not announced or historical source unavailable'
     sources:
     - https://cvpr.thecvf.com/
   A-SSCC:
-    last_attempt: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
     last_success: null
     needs_review: true
     issues:
-    - 'https://www.a-sscc2026.org/: HTTPError: 403 Client Error: Forbidden for url: https://www.a-sscc2026.org/'
     - '2024: abstract: not announced or historical source unavailable'
     - '2024: conference: not extracted this attempt; retained previous value'
     - '2024: https://ieeexplore.ieee.org/document/10849111/: conference: ParseError: Edition identity not found: A-SSCC 2024'
@@ -282,22 +200,11 @@ conferences:
     - '2024: venue: parsing incomplete; retained previous value'
     - '2025: abstract: not announced or historical source unavailable'
     - '2026: abstract: not announced or historical source unavailable'
-    - '2026: conference: not extracted this attempt; retained previous value'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: conference: ParseError: Official PDF
-      URL returned non-PDF content'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: notification: ParseError: Official
-      PDF URL returned non-PDF content'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: paper: ParseError: Official PDF URL
-      returned non-PDF content'
-    - '2026: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf: venue: ParseError: Official PDF URL
-      returned non-PDF content'
-    - '2026: notification: not extracted this attempt; retained previous value'
-    - '2026: paper: not extracted this attempt; retained previous value'
     sources:
     - https://www.a-sscc2026.org/
   ISICAS:
-    last_attempt: '2026-12-16T07:18:10Z'
-    last_success: '2026-12-16T07:18:10Z'
+    last_attempt: '2026-12-16T22:30:04Z'
+    last_success: '2026-12-16T22:30:04Z'
     needs_review: true
     issues:
     - '2024: abstract: not announced or historical source unavailable'
@@ -310,5 +217,5 @@ conferences:
     sources:
     - https://2026.ieee-isicas.org/
     - https://ieee-cas.org/conference-events
-last_success: '2026-12-16T07:18:10Z'
+last_success: '2026-12-16T22:30:04Z'
 record_count: 56
