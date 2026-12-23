@@ -166,5 +166,95 @@
     "url": "https://www.a-sscc2025.org/",
     "retrieved_on": "2026-11-03",
     "sha256": "57f3f8059a7bf56cc78c4706bb3434e35de65fa3435744a0ecf32b1ec4bb54a3"
+  },
+  {
+    "file": "2024.iccad.com_authors_initial-author-instructions.html",
+    "url": "https://2024.iccad.com/authors/initial-author-instructions",
+    "retrieved_on": "2026-12-23",
+    "sha256": "f051bee3287d31f80120a1af22972c89178ba7fb37a7d3e4d66d6b7e6de1ca0b"
+  },
+  {
+    "file": "2024.iccad.com.html",
+    "url": "https://2024.iccad.com/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "32ad48a6d489e078de0f39d1dc944dd17a7a50c0f8e44f9b1929233ecf7c2033"
+  },
+  {
+    "file": "2025.iccad.com_authors_initial-author-information.html",
+    "url": "https://2025.iccad.com/authors/initial-author-information",
+    "retrieved_on": "2026-12-23",
+    "sha256": "f16f7741dc775160d87612c3d382edebe0189c08ad5b71e515ac0ef033b68c6c"
+  },
+  {
+    "file": "2025.iccad.com.html",
+    "url": "https://2025.iccad.com/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "05b4fbbc1193a24d867567703aeaf362ad07c4f70c1744be7331d3623ca7bd0d"
+  },
+  {
+    "file": "ieee-cas.org_files_ieeecass_2026-02_iccad-2026-cfp.pdf",
+    "url": "https://ieee-cas.org/files/ieeecass/2026-02/iccad-2026-cfp.pdf",
+    "retrieved_on": "2026-12-23",
+    "sha256": "089bcd818d5cc3ff8ccbb9ee6d34f1fa8341766cc0ff7a1e65eaba41f7120636"
+  },
+  {
+    "file": "iccad.com_2026_authors_call-for-papers.html",
+    "url": "https://iccad.com/2026/authors/call-for-papers",
+    "retrieved_on": "2026-12-23",
+    "sha256": "d7b00ad1033b20665c5b6cd2b0c4bf55370258c64870521f65618fefaaddcf66"
+  },
+  {
+    "file": "iccad.com_2026.html",
+    "url": "https://iccad.com/2026",
+    "retrieved_on": "2026-12-23",
+    "sha256": "cbd047e482a6e558953f19d151d75ee56eb5331e5b0aab3dee88166ab6a8820a"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2024_cfp.html",
+    "url": "https://www.aspdac.com/aspdac2024/cfp/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "c94ca514314e647dc107cf97bad3f3370cde4d7bb9d6954e50980cebbeca707e"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2024.html",
+    "url": "https://www.aspdac.com/aspdac2024/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "a0f70331253489f195f9147d05b988918aa5257b9f0c3d0549c59efefad069ef"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2025_cfp.html",
+    "url": "https://www.aspdac.com/aspdac2025/cfp/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "d4d983e41d5621cfbd5dd8da97601d5c7eed1b1d1504df443c4b9754e6a2bbae"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2025.html",
+    "url": "https://www.aspdac.com/aspdac2025/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "dcf49a83f2f911945cd55af5bdf216993f1493982e614a6ba831dd8bae8bc8d2"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2026_cfp.html",
+    "url": "https://www.aspdac.com/aspdac2026/cfp/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "6e88d5643b1c4140ffca02620511ae8eb857b0ad404e2eea7a83cce4758a75f3"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2026.html",
+    "url": "https://www.aspdac.com/aspdac2026/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "1595fbbd0316c18fd824c62915783761f765056736b044238a2a8934d9b3355f"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2027_cfp.html",
+    "url": "https://www.aspdac.com/aspdac2027/cfp/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "f01e1da6f328300bab6d5b0d8c8d2bd0c577bf5278c186b7235bd397ad360764"
+  },
+  {
+    "file": "www.aspdac.com_aspdac2027.html",
+    "url": "https://www.aspdac.com/aspdac2027/",
+    "retrieved_on": "2026-12-23",
+    "sha256": "59a02a471e79bb2a565ceeb2e86553971a8d2da390c95915585669ffe917017f"
   }
 ]

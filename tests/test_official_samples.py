@@ -109,3 +109,38 @@ class FutureSamples(unittest.TestCase):
         values = announcement_entries((FIXTURES / 'www.esserc.org.html').read_bytes(), source, 'ESSERC')
         self.assertEqual(values[2027], dict(date='2027-09-06', end='2027-09-09', place='HELSINKI, Finland'))
         self.assertEqual(values[2028]['place'], 'BORDEAUX, France')
+
+
+class DesignAutomationSamples(unittest.TestCase):
+    def test_iccad_and_aspdac_registered_sources(self):
+        import json
+        import yaml
+        files = {e['url']: e['file'] for e in json.loads((FIXTURES / 'manifest.json').read_text())}
+        registry = {c['title']: c for c in yaml.safe_load((FIXTURES.parents[2] / 'utils/sources.yml').read_text())}
+        cases = [
+            ('ICCAD', 2024, '2024-04-28 23:59:00', '2024-05-05 23:59:00', '2024-06-30', '2024-10-27', '2024-10-31'),
+            ('ICCAD', 2025, '2025-04-14 23:59:00', '2025-04-21 23:59:00', '2025-06-30', '2025-10-26', '2025-10-30'),
+            ('ICCAD', 2026, '2026-04-07 23:59:00', '2026-04-14 23:59:00', '2026-07-11', '2026-11-08', '2026-11-12'),
+            ('ASP-DAC', 2024, '2023-07-28 17:00:00', '2023-08-04 17:00:00', '2023-09-11 17:00:00', '2024-01-22', '2024-01-25'),
+            ('ASP-DAC', 2025, '2024-07-05 17:00:00', '2024-07-12 17:00:00', '2024-09-08', '2025-01-20', '2025-01-23'),
+            ('ASP-DAC', 2026, '2025-07-04 17:00:00', '2025-07-11 17:00:00', '2025-09-05', '2026-01-19', '2026-01-22'),
+            ('ASP-DAC', 2027, '2026-07-11 17:00:00', '2026-07-18 17:00:00', '2026-09-04', '2027-01-25', '2027-01-28'),
+        ]
+        for title, year, abstract, paper, notification, start, end in cases:
+            with self.subTest(title=title, year=year):
+                events = {}
+                for source in registry[title]['editions'][year]['sources']:
+                    values, errors = parse_source((FIXTURES / files[source['url']]).read_bytes(), source, title, year)
+                    self.assertFalse(errors)
+                    events.update({e['kind']: e for e in values})
+                self.assertEqual([events[k]['date'] for k in ('abstract', 'paper', 'notification')], [abstract, paper, notification])
+                self.assertEqual(events['paper']['timezone'], 'UTC-12')
+                self.assertEqual((events['conference']['date'], events['conference']['end']), (start, end))
+                self.assertTrue(events['conference']['place'])
+
+    def test_colocated_event_link_is_not_an_edition(self):
+        from utils.collector.parsers import discover
+        page = b'<a href="/2027/cadathlon">CADathlon@ICCAD 2027</a>'
+        self.assertEqual(discover(page, 'https://iccad.com/', 'ICCAD', ['iccad.com'], 2024), {})
+        page = b'<a href="/2027">ICCAD 2027</a>'
+        self.assertIn(2027, discover(page, 'https://iccad.com/', 'ICCAD', ['iccad.com'], 2024))

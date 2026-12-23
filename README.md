@@ -4,7 +4,7 @@
 
 **사이트:** https://ojy0216.github.io/mms-deadlines/
 
-- Circuit: ISSCC, VLSI (IEEE/JSAP Symposium on VLSI Technology & Circuits), CICC, ESSERC, A-SSCC, ISICAS
+- Circuit: ISSCC, VLSI (IEEE/JSAP Symposium on VLSI Technology & Circuits), CICC, ESSERC, A-SSCC, ISICAS, ICCAD (IEEE/ACM International Conference on Computer-Aided Design), ASP-DAC
 - Algorithm: NeurIPS, ICLR, ICML, EMNLP, ECCV, ICCV, CVPR
 - 개최 연도 기준 올해와 이전 2개년, 그리고 공식 발표된 미래 회차를 포함합니다. 2026년에는 2024년부터 표시하며, 2027년부터 2024년 회차는 제외됩니다.
 - 본 논문의 초록·제출·채택 발표, EMNLP ARR 제출·commitment, 개최 기간·장소를 추적합니다. ISICAS는 공식 발표된 모든 저널별 제출 마감을 포함합니다. Workshop, late-news, 별도 부가 트랙의 제출 일정은 포함하지 않습니다.
@@ -150,7 +150,9 @@ isicas26:
 
 A-SSCC 2024의 개최 기간·장소도 IEEE Xplore의 공식 색인으로 확인해 보정했습니다. 원래 2024 학회 도메인은 현재 학회 자료를 제공하지 않으므로 일정 출처로 사용하지 않습니다. 확보하지 못한 2024 제출 마감은 TBA로 남깁니다. A-SSCC 2025는 공식 홈페이지의 취소선 처리된 원래 마감을 제외하고 연장 마감을 수집하며, 2026은 IEEE 대만 지부의 공식 CFP PDF를 사용합니다.
 
-이번 추가의 검증 기록과 화면은 [검증 기록](docs/verification/asscc-isicas/verification.md)에 있습니다.
+ICCAD(`iccad26`)와 ASP-DAC(`aspdac27`)은 공식 홈페이지와 CFP에서 본 논문의 초록·제출·채택 발표, 개최 기간·장소를 수집합니다. ASP-DAC의 회차 연도는 개최 연도이므로 제출 마감은 전년도입니다. 두 학회의 홈페이지는 연도별 회차 링크를 제공하지 않아 새 회차를 자동으로 발견하지 못합니다. 새 CFP가 공개되면 `utils/sources.yml`에 회차를 등록해야 합니다.
+
+A-SSCC·ISICAS 추가 당시의 검증 기록과 화면은 [검증 기록](docs/verification/asscc-isicas/verification.md)에 있습니다.
 
 ## 기여
 

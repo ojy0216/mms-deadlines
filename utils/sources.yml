@@ -771,3 +771,155 @@
           pattern: Date (?P<date>\d+ October 2027 – \d+ October 2027)
           range: true
         venue_pattern: Geographic Location (?P<place>Athens, Greece)
+- title: ICCAD
+  hosts:
+  - iccad.com
+  - 2025.iccad.com
+  - 2024.iccad.com
+  discovery:
+  - https://iccad.com/
+  editions:
+    2024:
+      link: https://2024.iccad.com/
+      evidence: https://2024.iccad.com/
+      sources:
+      - url: https://2024.iccad.com/authors/initial-author-instructions
+        identity: ICCAD 2024
+        rules:
+        - kind: abstract
+          pattern: abstract submission deadline is (?P<date>Sunday, April \d+, 2024 at \d+:\d+ AOE)
+        - kind: paper
+          pattern: paper submission deadline is (?P<date>Sunday, May \d+, 2024 at \d+:\d+ AOE)
+        - kind: notification
+          pattern: (?P<date>June \d+, 2024) Notification of Acceptance
+      - url: https://2024.iccad.com/
+        identity: ICCAD 2024
+        rules:
+        - kind: conference
+          range: true
+          pattern: (?P<date>October \d+ - \d+, 2024) (?P<place>New Jersey, USA)
+    2025:
+      link: https://2025.iccad.com/
+      evidence: https://2025.iccad.com/
+      sources:
+      - url: https://2025.iccad.com/authors/initial-author-information
+        identity: ICCAD 2025
+        rules:
+        - kind: abstract
+          pattern: abstract submission deadline is (?P<date>April \d+, 2025 at \d+:\d+ AOE)
+        - kind: paper
+          pattern: paper submission deadline is (?P<date>April \d+, 2025 at \d+:\d+ AOE)
+        - kind: notification
+          pattern: (?P<date>June \d+, 2025) Notification for Regular Papers
+      - url: https://2025.iccad.com/
+        identity: ICCAD 2025
+        rules:
+        - kind: conference
+          range: true
+          pattern: (?P<date>October \d+-\d+, 2025) (?P<place>Munich, Germany)
+    2026:
+      link: https://iccad.com/2026
+      evidence: https://iccad.com/2026/authors/call-for-papers
+      sources:
+      - url: https://ieee-cas.org/files/ieeecass/2026-02/iccad-2026-cfp.pdf
+        format: pdf
+        identity: ICCAD 2026
+        rules:
+        - kind: abstract
+          pattern: abstract submission deadline is (?P<date>April \d+, 2026 at \d+:\d+ AOE)
+        - kind: paper
+          pattern: paper submission deadline is (?P<date>April \d+, 2026 at \d+:\d+ AOE)
+      - url: https://iccad.com/2026/authors/call-for-papers
+        identity: ICCAD 2026
+        rules:
+        - kind: notification
+          pattern: (?P<date>Jul \d+, 2026) Notifications for Regular Papers
+      - url: https://iccad.com/2026
+        identity: ICCAD 2026
+        rules:
+        - kind: conference
+          range: true
+          pattern: (?P<date>November \d+-\d+, 2026) \| (?P<place>San Jose, California, USA)
+- title: ASP-DAC
+  hosts:
+  - www.aspdac.com
+  discovery:
+  - https://www.aspdac.com/
+  editions:
+    2024:
+      link: https://www.aspdac.com/aspdac2024/
+      evidence: https://www.aspdac.com/aspdac2024/
+      sources:
+      - url: https://www.aspdac.com/aspdac2024/cfp/
+        identity: ASP-DAC 2024
+        rules:
+        - kind: abstract
+          pattern: 'Deadline for Abstract:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2023)'
+        - kind: paper
+          pattern: 'Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2023)'
+          extended: true
+        - kind: notification
+          pattern: 'Notification of Acceptance:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2023)'
+      - url: https://www.aspdac.com/aspdac2024/
+        identity: ASP-DAC 2024
+        rules:
+        - kind: conference
+          range: true
+          pattern: 'Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2024)\s+Place:\s*(?P<place>Incheon Songdo Convensia, South Korea)'
+    2025:
+      link: https://www.aspdac.com/aspdac2025/
+      evidence: https://www.aspdac.com/aspdac2025/
+      sources:
+      - url: https://www.aspdac.com/aspdac2025/cfp/
+        identity: ASP-DAC 2025
+        rules:
+        - kind: abstract
+          pattern: 'Deadline for Abstract submission:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2024)'
+        - kind: paper
+          pattern: 'Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2024)'
+        - kind: notification
+          pattern: 'Notification of Acceptance:\s*(?P<date>[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2024)'
+      - url: https://www.aspdac.com/aspdac2025/
+        identity: ASP-DAC 2025
+        rules:
+        - kind: conference
+          range: true
+          pattern: 'Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2025)\s+Place:\s*(?P<place>Tokyo Odaiba Miraikan, Japan)'
+    2026:
+      link: https://www.aspdac.com/aspdac2026/
+      evidence: https://www.aspdac.com/aspdac2026/
+      sources:
+      - url: https://www.aspdac.com/aspdac2026/cfp/
+        identity: ASP-DAC 2026
+        rules:
+        - kind: abstract
+          pattern: 'Deadline for Abstract submission:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2025)'
+        - kind: paper
+          pattern: 'Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2025)'
+        - kind: notification
+          pattern: 'Notification of Acceptance:\s*(?P<date>[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2025)'
+      - url: https://www.aspdac.com/aspdac2026/
+        identity: ASP-DAC 2026
+        rules:
+        - kind: conference
+          range: true
+          pattern: 'Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2026)\s+Place:\s*(?P<place>Hong Kong Disneyland Hotel)'
+    2027:
+      link: https://www.aspdac.com/aspdac2027/
+      evidence: https://www.aspdac.com/aspdac2027/
+      sources:
+      - url: https://www.aspdac.com/aspdac2027/cfp/
+        identity: ASP-DAC 2027
+        rules:
+        - kind: abstract
+          pattern: 'Deadline for Abstract submission:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2026)'
+        - kind: paper
+          pattern: 'Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2026)'
+        - kind: notification
+          pattern: 'Notification of Acceptance:\s*(?P<date>[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2026)'
+      - url: https://www.aspdac.com/aspdac2027/
+        identity: ASP-DAC 2027
+        rules:
+        - kind: conference
+          range: true
+          pattern: 'Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2027)\s+Place:\s*(?P<place>Hitotsubashi Hall, National Center of Sciences Building, Tokyo, Japan)'

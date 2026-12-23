@@ -4,8 +4,8 @@ from datetime import date, datetime, timedelta, timezone
 import re
 from zoneinfo import ZoneInfo
 
-TITLES = ('ISSCC', 'VLSI', 'CICC', 'ESSERC', 'A-SSCC', 'ISICAS', 'NeurIPS', 'ICLR', 'ICML', 'EMNLP', 'ECCV', 'ICCV', 'CVPR')
-CIRCUIT_TITLES = frozenset(('ISSCC', 'VLSI', 'CICC', 'ESSERC', 'A-SSCC', 'ISICAS'))
+TITLES = ('ISSCC', 'VLSI', 'CICC', 'ESSERC', 'A-SSCC', 'ISICAS', 'ICCAD', 'ASP-DAC', 'NeurIPS', 'ICLR', 'ICML', 'EMNLP', 'ECCV', 'ICCV', 'CVPR')
+CIRCUIT_TITLES = frozenset(('ISSCC', 'VLSI', 'CICC', 'ESSERC', 'A-SSCC', 'ISICAS', 'ICCAD', 'ASP-DAC'))
 KINDS = ('abstract', 'paper', 'arr', 'commitment', 'notification', 'conference')
 
 

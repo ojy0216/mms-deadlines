@@ -27,7 +27,7 @@ def document(content, pdf=False):
         text = ' '.join(page.extract_text() or '' for page in PdfReader(BytesIO(content)).pages)
         return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', text)), None
     soup = BeautifulSoup(content, 'html.parser')
-    for tag in soup.select('del, s, strike'):
+    for tag in soup.select('del, s, strike, [style*="line-through"]'):
         tag.decompose()
     return soup.get_text(' ', strip=True), soup
 
@@ -64,6 +64,7 @@ def parse_value(raw, kind, source, year):
         if re.search(rf'\b{abbreviation}\b', raw):
             tz = name
     cleaned = re.sub(r'\(?Anywhere on Earth\)?|\bAOE\b|\bUTC\b', '', raw, flags=re.I)
+    cleaned = re.sub(r'\((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\)', '', cleaned, flags=re.I)
     cleaned = cleaned.replace('•', ' ').replace('·', ' ')
     cleaned = re.sub(r'\b(?:HST|PST|PDT|EDT|EST|JST|PT|ET)\b', '', cleaned)
     parsed = parse_date(cleaned, fuzzy=False, default=datetime(2000, 1, 1))
@@ -334,7 +335,8 @@ def discover(content, root_url, title, allowed_hosts, minimum_year):
         # Year selectors are valid, unrelated dated news links are not.
         match = re.fullmatch(r'(?:' + re.escape(title) + r'\s*)?(20\d{2})', label, re.I)
         if not match:
-            match = re.search(r'\b' + re.escape(title) + r'\s*(20\d{2})\b', label, re.I)
+            # Co-located events such as CADathlon@ICCAD 2026 are not the edition's site.
+            match = re.search(r'(?<!@)\b' + re.escape(title) + r'\s*(20\d{2})\b', label, re.I)
         if not match:
             continue
         year = int(match[1])

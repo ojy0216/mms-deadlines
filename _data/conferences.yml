@@ -816,6 +816,76 @@
       pattern: Date (?P<date>\d+ October 2027 – \d+ October 2027)
       range: true
     venue_pattern: Geographic Location (?P<place>Athens, Greece)
+- title: ASP-DAC
+  year: 2027
+  id: aspdac27
+  link: https://www.aspdac.com/aspdac2027/
+  deadline: '2026-07-18 17:00:00'
+  timezone: UTC-12
+  date: 2027-01-25 – 2027-01-28
+  place: Hitotsubashi Hall, National Center of Sciences Building, Tokyo, Japan
+  sub: Circuit
+  edition_sources:
+  - https://www.aspdac.com/aspdac2027/
+  events:
+  - kind: abstract
+    date: '2026-07-11 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2027/cfp/
+    utc: '2026-07-12T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2026-07-18 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2027/cfp/
+    utc: '2026-07-19T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2026-09-04'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2027/cfp/
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2027-01-25'
+    end: '2027-01-28'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2027/
+    place: Hitotsubashi Hall, National Center of Sciences Building, Tokyo, Japan
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://www.aspdac.com/aspdac2027/
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://www.aspdac.com/aspdac2027/cfp/
+    identity: ASP-DAC 2027
+    rules:
+    - kind: abstract
+      pattern: Deadline for Abstract submission:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2026)
+    - kind: paper
+      pattern: Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2026)
+    - kind: notification
+      pattern: Notification of Acceptance:\s*(?P<date>[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2026)
+  - url: https://www.aspdac.com/aspdac2027/
+    identity: ASP-DAC 2027
+    rules:
+    - kind: conference
+      range: true
+      pattern: Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2027)\s+Place:\s*(?P<place>Hitotsubashi Hall, National Center
+        of Sciences Building, Tokyo, Japan)
 - title: NeurIPS
   year: 2027
   id: neurips27
@@ -1551,6 +1621,146 @@
       pattern: (?P<date>\d+–\d+ December 2026) ISICAS 2026 The symposium
       range: true
     venue_pattern: Location (?P<place>Torino, Italy) Dates
+- title: ICCAD
+  year: 2026
+  id: iccad26
+  link: https://iccad.com/2026
+  deadline: '2026-04-14 23:59:00'
+  timezone: UTC-12
+  date: 2026-11-08 – 2026-11-12
+  place: San Jose, California, USA
+  sub: Circuit
+  edition_sources:
+  - https://iccad.com/2026/authors/call-for-papers
+  events:
+  - kind: abstract
+    date: '2026-04-07 23:59:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://ieee-cas.org/files/ieeecass/2026-02/iccad-2026-cfp.pdf
+    utc: '2026-04-08T11:59:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2026-04-14 23:59:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://ieee-cas.org/files/ieeecass/2026-02/iccad-2026-cfp.pdf
+    utc: '2026-04-15T11:59:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2026-07-11'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://iccad.com/2026/authors/call-for-papers
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2026-11-08'
+    end: '2026-11-12'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://iccad.com/2026
+    place: San Jose, California, USA
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://iccad.com/2026
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://ieee-cas.org/files/ieeecass/2026-02/iccad-2026-cfp.pdf
+    format: pdf
+    identity: ICCAD 2026
+    rules:
+    - kind: abstract
+      pattern: abstract submission deadline is (?P<date>April \d+, 2026 at \d+:\d+ AOE)
+    - kind: paper
+      pattern: paper submission deadline is (?P<date>April \d+, 2026 at \d+:\d+ AOE)
+  - url: https://iccad.com/2026/authors/call-for-papers
+    identity: ICCAD 2026
+    rules:
+    - kind: notification
+      pattern: (?P<date>Jul \d+, 2026) Notifications for Regular Papers
+  - url: https://iccad.com/2026
+    identity: ICCAD 2026
+    rules:
+    - kind: conference
+      range: true
+      pattern: (?P<date>November \d+-\d+, 2026) \| (?P<place>San Jose, California, USA)
+- title: ASP-DAC
+  year: 2026
+  id: aspdac26
+  link: https://www.aspdac.com/aspdac2026/
+  deadline: '2025-07-11 17:00:00'
+  timezone: UTC-12
+  date: 2026-01-19 – 2026-01-22
+  place: Hong Kong Disneyland Hotel
+  sub: Circuit
+  edition_sources:
+  - https://www.aspdac.com/aspdac2026/
+  events:
+  - kind: abstract
+    date: '2025-07-04 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2026/cfp/
+    utc: '2025-07-05T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2025-07-11 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2026/cfp/
+    utc: '2025-07-12T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2025-09-05'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2026/cfp/
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2026-01-19'
+    end: '2026-01-22'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2026/
+    place: Hong Kong Disneyland Hotel
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://www.aspdac.com/aspdac2026/
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://www.aspdac.com/aspdac2026/cfp/
+    identity: ASP-DAC 2026
+    rules:
+    - kind: abstract
+      pattern: Deadline for Abstract submission:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2025)
+    - kind: paper
+      pattern: Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2025)
+    - kind: notification
+      pattern: Notification of Acceptance:\s*(?P<date>[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2025)
+  - url: https://www.aspdac.com/aspdac2026/
+    identity: ASP-DAC 2026
+    rules:
+    - kind: conference
+      range: true
+      pattern: Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2026)\s+Place:\s*(?P<place>Hong Kong Disneyland Hotel)
 - title: NeurIPS
   year: 2026
   id: neurips26
@@ -2381,6 +2591,142 @@
       pattern: (?P<date>October \d+-\d+, 2025), Qingdao, China
       range: true
     venue_pattern: (?P<place>Qingdao, China)
+- title: ICCAD
+  year: 2025
+  id: iccad25
+  link: https://2025.iccad.com/
+  deadline: '2025-04-21 23:59:00'
+  timezone: UTC-12
+  date: 2025-10-26 – 2025-10-30
+  place: Munich, Germany
+  sub: Circuit
+  edition_sources:
+  - https://2025.iccad.com/
+  events:
+  - kind: abstract
+    date: '2025-04-14 23:59:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://2025.iccad.com/authors/initial-author-information
+    utc: '2025-04-15T11:59:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2025-04-21 23:59:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://2025.iccad.com/authors/initial-author-information
+    utc: '2025-04-22T11:59:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2025-06-30'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2025.iccad.com/authors/initial-author-information
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2025-10-26'
+    end: '2025-10-30'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2025.iccad.com/
+    place: Munich, Germany
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://2025.iccad.com/
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://2025.iccad.com/authors/initial-author-information
+    identity: ICCAD 2025
+    rules:
+    - kind: abstract
+      pattern: abstract submission deadline is (?P<date>April \d+, 2025 at \d+:\d+ AOE)
+    - kind: paper
+      pattern: paper submission deadline is (?P<date>April \d+, 2025 at \d+:\d+ AOE)
+    - kind: notification
+      pattern: (?P<date>June \d+, 2025) Notification for Regular Papers
+  - url: https://2025.iccad.com/
+    identity: ICCAD 2025
+    rules:
+    - kind: conference
+      range: true
+      pattern: (?P<date>October \d+-\d+, 2025) (?P<place>Munich, Germany)
+- title: ASP-DAC
+  year: 2025
+  id: aspdac25
+  link: https://www.aspdac.com/aspdac2025/
+  deadline: '2024-07-12 17:00:00'
+  timezone: UTC-12
+  date: 2025-01-20 – 2025-01-23
+  place: Tokyo Odaiba Miraikan, Japan
+  sub: Circuit
+  edition_sources:
+  - https://www.aspdac.com/aspdac2025/
+  events:
+  - kind: abstract
+    date: '2024-07-05 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2025/cfp/
+    utc: '2024-07-06T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2024-07-12 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2025/cfp/
+    utc: '2024-07-13T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2024-09-08'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2025/cfp/
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2025-01-20'
+    end: '2025-01-23'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2025/
+    place: Tokyo Odaiba Miraikan, Japan
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://www.aspdac.com/aspdac2025/
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://www.aspdac.com/aspdac2025/cfp/
+    identity: ASP-DAC 2025
+    rules:
+    - kind: abstract
+      pattern: Deadline for Abstract submission:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2024)
+    - kind: paper
+      pattern: Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2024)
+    - kind: notification
+      pattern: Notification of Acceptance:\s*(?P<date>[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2024)
+  - url: https://www.aspdac.com/aspdac2025/
+    identity: ASP-DAC 2025
+    rules:
+    - kind: conference
+      range: true
+      pattern: Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2025)\s+Place:\s*(?P<place>Tokyo Odaiba Miraikan, Japan)
 - title: NeurIPS
   year: 2025
   id: neurips25
@@ -3141,6 +3487,146 @@
     - kind: notification
       pattern: Noti.cation of Acceptance:\s*(?P<date>July \d+, 2024)
     format: pdf
+- title: ICCAD
+  year: 2024
+  id: iccad24
+  link: https://2024.iccad.com/
+  deadline: '2024-05-05 23:59:00'
+  timezone: UTC-12
+  date: 2024-10-27 – 2024-10-31
+  place: New Jersey, USA
+  sub: Circuit
+  edition_sources:
+  - https://2024.iccad.com/
+  events:
+  - kind: abstract
+    date: '2024-04-28 23:59:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://2024.iccad.com/authors/initial-author-instructions
+    utc: '2024-04-29T11:59:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2024-05-05 23:59:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://2024.iccad.com/authors/initial-author-instructions
+    utc: '2024-05-06T11:59:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2024-06-30'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2024.iccad.com/authors/initial-author-instructions
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2024-10-27'
+    end: '2024-10-31'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2024.iccad.com/
+    place: New Jersey, USA
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://2024.iccad.com/
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://2024.iccad.com/authors/initial-author-instructions
+    identity: ICCAD 2024
+    rules:
+    - kind: abstract
+      pattern: abstract submission deadline is (?P<date>Sunday, April \d+, 2024 at \d+:\d+ AOE)
+    - kind: paper
+      pattern: paper submission deadline is (?P<date>Sunday, May \d+, 2024 at \d+:\d+ AOE)
+    - kind: notification
+      pattern: (?P<date>June \d+, 2024) Notification of Acceptance
+  - url: https://2024.iccad.com/
+    identity: ICCAD 2024
+    rules:
+    - kind: conference
+      range: true
+      pattern: (?P<date>October \d+ - \d+, 2024) (?P<place>New Jersey, USA)
+- title: ASP-DAC
+  year: 2024
+  id: aspdac24
+  link: https://www.aspdac.com/aspdac2024/
+  deadline: '2023-08-04 17:00:00'
+  timezone: UTC-12
+  date: 2024-01-22 – 2024-01-25
+  place: Incheon Songdo Convensia, South Korea
+  sub: Circuit
+  edition_sources:
+  - https://www.aspdac.com/aspdac2024/
+  events:
+  - kind: abstract
+    date: '2023-07-28 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2024/cfp/
+    utc: '2023-07-29T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: paper
+    date: '2023-08-04 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2024/cfp/
+    utc: '2023-08-05T05:00:00Z'
+    extended: true
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: notification
+    date: '2023-09-11 17:00:00'
+    precision: datetime
+    timezone: UTC-12
+    sources:
+    - https://www.aspdac.com/aspdac2024/cfp/
+    utc: '2023-09-12T05:00:00Z'
+    checked_at: '2026-12-23T06:14:47Z'
+  - kind: conference
+    date: '2024-01-22'
+    end: '2024-01-25'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://www.aspdac.com/aspdac2024/
+    place: Incheon Songdo Convensia, South Korea
+    checked_at: '2026-12-23T06:14:47Z'
+  needs_review: false
+  issues: []
+  last_attempt: '2026-12-23T06:14:47Z'
+  place_sources:
+  - https://www.aspdac.com/aspdac2024/
+  place_checked_at: '2026-12-23T06:14:47Z'
+  last_success: '2026-12-23T06:14:47Z'
+  collection_sources:
+  - url: https://www.aspdac.com/aspdac2024/cfp/
+    identity: ASP-DAC 2024
+    rules:
+    - kind: abstract
+      pattern: Deadline for Abstract:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\), 2023)
+    - kind: paper
+      pattern: Deadline for PDF uploading:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2023)
+      extended: true
+    - kind: notification
+      pattern: Notification of Acceptance:\s*(?P<date>5\s?PM AOE \(Anywhere on Earth\)\s+[A-Za-z]+\.? \d+\s*\([A-Za-z]+\),
+        2023)
+  - url: https://www.aspdac.com/aspdac2024/
+    identity: ASP-DAC 2024
+    rules:
+    - kind: conference
+      range: true
+      pattern: Date:\s*(?P<date>Jan\s?\.\s*\d+\s*-\s*\d+\s*,\s*2024)\s+Place:\s*(?P<place>Incheon Songdo Convensia, South
+        Korea)
 - title: NeurIPS
   year: 2024
   id: neurips24
