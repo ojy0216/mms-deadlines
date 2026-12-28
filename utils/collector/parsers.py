@@ -262,6 +262,9 @@ def parse_source(content, source, title, year):
                 raise ParseError('Expected schedule text missing')
             for match in matches:
                 values = match.groupdict()
+                # Some schedules state the year once in the heading; it must be captured, never assumed.
+                if values.get('year'):
+                    values['date'] = f"{values['date']}, {values['year']}"
                 if rule.get('range'):
                     start, end = meeting_range(values['date'], year)
                     event = dict(kind=rule['kind'], date=start, end=end, precision='date', timezone='TBA', sources=[source['url']])

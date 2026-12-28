@@ -199,8 +199,8 @@ conferences:
     sources:
     - https://www.a-sscc2026.org/
   ISICAS:
-    last_attempt: '2026-12-27T19:27:17Z'
-    last_success: '2026-12-27T19:27:17Z'
+    last_attempt: '2026-12-28T05:14:19Z'
+    last_success: '2026-12-28T05:14:19Z'
     needs_review: true
     issues:
     - '2024: abstract: not announced or historical source unavailable'
@@ -208,10 +208,8 @@ conferences:
     - '2025: notification: not announced or historical source unavailable'
     - '2026: abstract: not announced or historical source unavailable'
     - '2027: abstract: not announced or historical source unavailable'
-    - '2027: notification: not announced or historical source unavailable'
-    - '2027: paper: not announced or historical source unavailable'
     sources:
-    - https://2026.ieee-isicas.org/
+    - https://2027.ieee-isicas.org/
     - https://ieee-cas.org/conference-events
   ICCAD:
     last_attempt: '2026-12-27T19:27:17Z'

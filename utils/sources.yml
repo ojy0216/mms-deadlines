@@ -605,12 +605,13 @@
         venue_pattern: Location:\s*(?P<place>The Lin Hotel, Taichung, Taiwan)
 - title: ISICAS
   hosts:
+  - 2027.ieee-isicas.org
   - 2026.ieee-isicas.org
   - 2025.ieee-isicas.org
   - www.isicas2024.org
   - ieee-cas.org
   discovery:
-  - https://2026.ieee-isicas.org/
+  - https://2027.ieee-isicas.org/
   - https://ieee-cas.org/conference-events
   editions:
     2024:
@@ -761,9 +762,42 @@
         venue_pattern: Location (?P<place>Torino, Italy) Dates
       submission_tracks: *journals005
     2027:
-      link: https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
-      evidence: https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
+      link: https://2027.ieee-isicas.org/
+      evidence: https://2027.ieee-isicas.org/call-for-papers/
+      submission_tracks: *journals005
       sources:
+      - url: https://2027.ieee-isicas.org/call-for-papers/
+        identity: Call for Papers — ISICAS 2027
+        rules:
+        - kind: paper
+          pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTCAS-I\s+IEEE
+          track: tcas-i
+          track_label: TCAS-I
+        - kind: paper
+          pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTBioCAS\s+IEEE
+          track: tbiocas
+          track_label: TBioCAS
+        - kind: paper
+          pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTCAS-AI\s+IEEE
+          track: tcas-ai
+          track_label: TCAS-AI
+        - kind: paper
+          pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTVLSI\s+IEEE
+          track: tvlsi
+          track_label: TVLSI
+        - kind: paper
+          pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTCAS-II\s+IEEE
+          track: tcas-ii
+          track_label: TCAS-II
+        - kind: paper
+          pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bOJCAS\s+IEEE
+          track: ojcas
+          track_label: OJCAS
+        - kind: notification
+          pattern: Important dates, (?P<year>2027)\s[\s\S]*?(?P<date>[A-Za-z]+ \d+)\s+Notification of acceptance
+        - kind: conference
+          pattern: (?P<date>October \d+–\d+, 2027)
+          range: true
       - url: https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
         identity: 2027 IEEE International Symposium on Integrated Circuits and Systems
         rules:

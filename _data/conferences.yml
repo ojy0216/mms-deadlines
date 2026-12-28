@@ -763,14 +763,14 @@
 - title: ISICAS
   year: 2027
   id: isicas27
-  link: https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
+  link: https://2027.ieee-isicas.org/
   deadline: TBA
   timezone: TBA
   date: 2027-10-25 – 2027-10-27
   place: Athens, Greece
   sub: Circuit
   edition_sources:
-  - https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
+  - https://2027.ieee-isicas.org/call-for-papers/
   events:
   - kind: abstract
     date: TBA
@@ -779,36 +779,116 @@
     sources: []
     checked_at: null
   - kind: paper
-    date: TBA
-    precision: tba
+    date: '2027-03-22'
+    precision: date
     timezone: TBA
-    sources: []
-    checked_at: null
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    track: tcas-i
+    track_label: TCAS-I
+    checked_at: '2026-12-28T05:14:19Z'
+  - kind: paper
+    date: '2027-03-22'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    track: tbiocas
+    track_label: TBioCAS
+    checked_at: '2026-12-28T05:14:19Z'
+  - kind: paper
+    date: '2027-03-22'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    track: tcas-ai
+    track_label: TCAS-AI
+    checked_at: '2026-12-28T05:14:19Z'
+  - kind: paper
+    date: '2027-03-22'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    track: tvlsi
+    track_label: TVLSI
+    checked_at: '2026-12-28T05:14:19Z'
+  - kind: paper
+    date: '2027-03-22'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    track: tcas-ii
+    track_label: TCAS-II
+    checked_at: '2026-12-28T05:14:19Z'
+  - kind: paper
+    date: '2027-03-22'
+    precision: date
+    timezone: TBA
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    track: ojcas
+    track_label: OJCAS
+    checked_at: '2026-12-28T05:14:19Z'
   - kind: notification
-    date: TBA
-    precision: tba
+    date: '2027-06-29'
+    precision: date
     timezone: TBA
-    sources: []
-    checked_at: null
+    sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
+    checked_at: '2026-12-28T05:14:19Z'
   - kind: conference
     date: '2027-10-25'
     end: '2027-10-27'
     precision: date
     timezone: TBA
     sources:
+    - https://2027.ieee-isicas.org/call-for-papers/
     - https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
-    checked_at: '2026-12-27T19:27:17Z'
+    checked_at: '2026-12-28T05:14:19Z'
   needs_review: true
   issues:
   - 'abstract: not announced or historical source unavailable'
-  - 'notification: not announced or historical source unavailable'
-  - 'paper: not announced or historical source unavailable'
-  last_attempt: '2026-12-27T19:27:17Z'
+  last_attempt: '2026-12-28T05:14:19Z'
   place_sources:
   - https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
-  place_checked_at: '2026-12-27T19:27:17Z'
-  last_success: '2026-12-27T19:27:17Z'
+  place_checked_at: '2026-12-28T05:14:19Z'
+  last_success: '2026-12-28T05:14:19Z'
   collection_sources:
+  - url: https://2027.ieee-isicas.org/call-for-papers/
+    identity: Call for Papers — ISICAS 2027
+    rules:
+    - kind: paper
+      pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTCAS-I\s+IEEE
+      track: tcas-i
+      track_label: TCAS-I
+    - kind: paper
+      pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTBioCAS\s+IEEE
+      track: tbiocas
+      track_label: TBioCAS
+    - kind: paper
+      pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTCAS-AI\s+IEEE
+      track: tcas-ai
+      track_label: TCAS-AI
+    - kind: paper
+      pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTVLSI\s+IEEE
+      track: tvlsi
+      track_label: TVLSI
+    - kind: paper
+      pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bTCAS-II\s+IEEE
+      track: tcas-ii
+      track_label: TCAS-II
+    - kind: paper
+      pattern: Paper submission deadline\s+(?P<date>[A-Za-z]+ \d+, 2027)\s+Topics include[\s\S]*?special issues of[\s\S]*?\bOJCAS\s+IEEE
+      track: ojcas
+      track_label: OJCAS
+    - kind: notification
+      pattern: Important dates, (?P<year>2027)\s[\s\S]*?(?P<date>[A-Za-z]+ \d+)\s+Notification of acceptance
+    - kind: conference
+      pattern: (?P<date>October \d+–\d+, 2027)
+      range: true
   - url: https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems
     identity: 2027 IEEE International Symposium on Integrated Circuits and Systems
     rules:

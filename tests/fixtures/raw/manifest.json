@@ -256,5 +256,11 @@
     "url": "https://www.aspdac.com/aspdac2027/",
     "retrieved_on": "2026-12-23",
     "sha256": "59a02a471e79bb2a565ceeb2e86553971a8d2da390c95915585669ffe917017f"
+  },
+  {
+    "file": "2027.ieee-isicas.org_call-for-papers.html",
+    "url": "https://2027.ieee-isicas.org/call-for-papers/",
+    "retrieved_on": "2026-12-28",
+    "sha256": "e7daf4929390a1411b562247b2b8849bebe46a989fa06b819fd1c618dea4f8aa"
   }
 ]

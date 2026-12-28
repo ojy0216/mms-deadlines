@@ -25,7 +25,7 @@
 
 저널별 제출은 `kind: paper`, `track: tcas-i`, `track_label: TCAS-I`처럼 저장합니다. 목록의 다음 일정, 상세, 과거 회차 참고, 캘린더와 ICS 제목에 저널명을 표시합니다. 이벤트 식별·병합·중복 검증은 `(kind, track)` 기준이며, ICS UID는 `isicas26-paper-tcas-i@mms-deadlines`처럼 track을 붙입니다. track이 없는 기존 이벤트의 UID는 유지합니다. 호환용 단일 `deadline`은 가장 이른 확인된 제출 일정으로 계산하되, 그 일정이 날짜만 알려졌다면 TBA입니다.
 
-ISICAS 2026은 [공식 일정](https://2026.ieee-isicas.org/authors/important-dates.html)에 따라 TCAS-I·TBioCAS·TCAS-AI·TVLSI는 **5월 11일**, TCAS-II·OJCAS는 **6월 1일**을 저장합니다. 시각이 없어 모두 날짜 정밀도를 유지합니다. ISICAS 2024는 당시 발표된 4개 저널, 2025–2026은 6개 저널을 등록합니다. [IEEE가 발표한 ISICAS 2027](https://ieee-cas.org/event/conference/2027-ieee-international-symposium-integrated-circuits-and-systems)은 개최 정보만 반영하고 제출 일정·저널 목록은 발표 전까지 추정하지 않습니다.
+ISICAS 2026은 [공식 일정](https://2026.ieee-isicas.org/authors/important-dates.html)에 따라 TCAS-I·TBioCAS·TCAS-AI·TVLSI는 **5월 11일**, TCAS-II·OJCAS는 **6월 1일**을 저장합니다. 시각이 없어 모두 날짜 정밀도를 유지합니다. ISICAS 2024는 당시 발표된 4개 저널, 2025–2026은 6개 저널을 등록합니다. [ISICAS 2027 CFP](https://2027.ieee-isicas.org/call-for-papers/)는 6개 저널 공통 제출 마감 **2027년 3월 22일**, 채택 발표 6월 29일을 공지했으며 이 역시 시각이 없어 날짜 정밀도로 저장합니다.
 
 ## 최초 GitHub Pages 설정
 

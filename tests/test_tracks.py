@@ -175,6 +175,7 @@ class NewOfficialSamples(unittest.TestCase):
             ('ISICAS', 2024): {'tcas-i': '2024-04-29', 'tcas-ii': '2024-04-29', 'tbiocas': '2024-04-29', 'ojcas': '2024-04-29'},
             ('ISICAS', 2025): {'tcas-i': '2025-03-06', 'tcas-ii': '2025-03-06', 'tbiocas': '2025-03-20', 'tcas-ai': '2025-03-06', 'tvlsi': '2025-03-20', 'ojcas': '2025-03-20'},
             ('ISICAS', 2026): {'tcas-i': '2026-05-11', 'tbiocas': '2026-05-11', 'tcas-ai': '2026-05-11', 'tvlsi': '2026-05-11', 'tcas-ii': '2026-06-01', 'ojcas': '2026-06-01'},
+            ('ISICAS', 2027): dict.fromkeys(('tcas-i', 'tbiocas', 'tcas-ai', 'tvlsi', 'tcas-ii', 'ojcas'), '2027-03-22'),
         }
         for config in (c for c in registry if c['title'] in ('A-SSCC', 'ISICAS')):
             for year, edition in config['editions'].items():
@@ -200,6 +201,9 @@ class NewOfficialSamples(unittest.TestCase):
                     self.assertEqual(papers[0]['utc'], day + 'T20:00:00Z')
                     if year == 2025:
                         self.assertTrue(papers[0]['extended'])
+                if (config['title'], year) == ('ISICAS', 2027):
+                    # The year appears only in the "Important dates, 2027" heading.
+                    self.assertEqual(next(e for e in values if e['kind'] == 'notification')['date'], '2027-06-29')
                 meeting = next(e for e in values if e['kind'] == 'conference')
                 self.assertEqual((meeting['date'], meeting['end']), {
                     ('A-SSCC', 2026): ('2026-11-01', '2026-11-04'),
